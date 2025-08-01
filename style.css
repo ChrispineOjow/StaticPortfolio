@@ -1,0 +1,753 @@
+/* 1. Use a more-intuitive box-sizing model */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Remove default margin */
+* {
+  margin: 0;
+}
+
+/* 3. Enable keyword animations */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  /* 4. Add accessible line-height */
+  line-height: 1.5;
+  font-family: 'Inter', sans-serif;
+  /* 5. Improve text rendering */
+  -webkit-font-smoothing: antialiased;
+  overflow-x:hidden;
+ 
+}
+
+/* 6. Improve media defaults */
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* 7. Inherit fonts for form controls */
+input, button, textarea, select {
+  font: inherit;
+}
+
+/* 8. Avoid text overflows */
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+/* 9. Improve line wrapping */
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+/*The above section is the css bosy reset of all the settings in the body that may be in different browsers.*/
+
+
+
+#navigation{
+
+  background-color: #262829;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+  min-height: 60px;
+  position:sticky;
+  width: 100%;
+  top:0;
+  z-index: 1000;
+
+}
+
+#navigation nav{
+
+  display:flex;
+  flex-grow:1;
+  flex-basis: 0;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+}
+
+.navigation-text{
+
+  display:flex;
+  flex-wrap: wrap;
+  flex-grow:1;
+  justify-content: flex-end;
+  align-items: center;
+  gap:20px;
+
+}
+
+.navigation-text ul {
+
+  display:flex;
+  flex-wrap:wrap;
+  list-style:none;
+  padding:0;
+  margin:0;
+  gap:15px;
+
+}
+
+.navigation-text ul li a{
+
+  text-decoration:none;
+  color:white;
+  white-space:nowrap;
+
+}
+
+
+.logo{
+
+  font-size: 20px;
+  color:white;
+  text-decoration:none;
+}
+
+
+
+/*The section above deals with the navigation section of the website*/
+
+#home{
+
+  height:820px;
+  background-color: #1E293D;
+}
+
+#home img{
+
+  border-radius:50% ;
+  float: right;
+  margin-right: 140px;
+  margin-top: 150px;
+  border:5px solid #33B8C5;
+  
+}
+
+.home-text{
+
+  position: relative;
+  top: 150px;
+  left: 30px;
+
+}
+
+.home-text h1{
+
+  font-size: 40px;
+  color: #2FB4C1;
+  justify-content: space-around;
+  padding-bottom: 10px;
+}
+
+.home-text h3,
+.home-text p {
+
+  color:#7E838A;
+  padding-bottom: 10px;
+
+}
+
+.btn{
+
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+
+
+.btn-style{
+  padding: 10px;
+  border:1px solid #313B4A;
+  border-radius: 10px;
+  margin-right:15px;
+  text-decoration: none;
+}
+
+.btn-style1{
+
+  background-color:#33B8C5;
+  color:#133139;
+  font-size: 13px;
+}
+
+.btn-style2:hover{
+
+  background-color:#313B4A;
+  color:#33B8C5;
+  font-size: 13px;
+}
+
+.btn-style2{
+
+  color: white;
+  font-size:13px;
+}
+
+.social-icons{
+
+  position: relative;
+  right: 52px;
+  display:flex;
+  flex-wrap:wrap;
+  list-style:none;
+  padding-top:30px;
+  margin:0;
+  gap:30px;
+
+}
+
+.social-icons li {
+
+  border:1px solid #404241;
+  background-color: #262828;
+  color: white;
+  border-radius:8px;
+  padding: 20px 25px;
+  
+
+}
+ 
+.social-icons i{
+
+  color:white;
+
+}
+
+.social-icons li:hover{
+
+  background-color:#33B8C5 ;
+  cursor: pointer;
+}
+
+
+.social-icons li:hover i{
+
+  color: black;
+}
+  
+/* Makes the social icons change the color from white to black when you hover around the li */
+/*The above section deals with the home section*/
+
+#about-me{
+
+  height: 700px;
+  background-color: #262828;
+}
+
+.section-header h2{
+
+position: relative;
+text-align: center;
+color: white;
+padding-top: 100px;
+ 
+}
+
+
+.section-header{
+
+  width:100%;
+  text-align: center;
+}
+
+.experience{
+
+  float:right;
+  margin-right: 20px;
+}
+
+
+.about-me-text{
+
+  width: 700px;
+  margin: 80px 50px;
+}
+
+.about-me-text p {
+
+  margin: 15px;
+  color: #7C8080;
+}
+
+.box-section{
+
+  background-color: #3C2625;
+  margin: 50px;
+  width: 350px;
+  height: 120px;
+  padding: 23px;
+  border-radius:15px;
+  border:2px solid #4F4041;
+
+}
+
+.box-section p{
+
+  text-align: center;
+}
+
+.box-section p:first-child{
+
+  color: #33B8C5;
+  font-size: 25px;
+}
+
+.box-section p:nth-child(2){
+
+  color: #888484;
+
+}
+
+.box-section:hover{
+
+  transform: translateY(-20px);
+ 
+
+}
+/*The above section is th about me section */
+
+
+#skills{
+
+  background-color: #35281C;
+  height:770px;
+  align-items: center;
+  padding: 10px 150px;
+}
+
+.skill-grid{
+
+  margin-top: 30px;
+  display: flex;
+  flex-wrap:wrap;
+  flex-direction: row;
+  height: 200px;
+  
+
+}
+
+.class-card{
+
+  background-color: #262828;
+  margin: 20px;
+  width: 500px;
+  height: 200px;
+  border-radius: 15px;
+  padding: 40px;
+  border:2px solid #404242;
+ 
+  
+}
+
+.class-card ul {
+
+  display: flex;
+  flex-wrap:wrap;
+  flex-direction: row;
+  font-size: 15px;
+  
+
+}
+
+.class-card ul li {
+
+  list-style: none;
+  background: #2F273B;
+  width: 130px;
+  margin: 5px;
+  text-align: center;
+  border-radius: 15px;
+  color: #F4F4F4;
+  border:2px solid #45414F;
+  
+}
+
+.class-card h4{
+
+  color: #2FB4C1;
+}
+
+.class-card li:hover {
+
+  background-color: #2FB4C1;
+  border: 1px solid #2FB4C1;
+  color:black;
+  cursor:text;
+}
+/* The above section styles the skills section*/
+
+
+#education{
+
+  height:600px;
+  background-color: #262828;
+
+}
+
+.education-text{
+
+  margin: 60px 60px;
+}
+
+.resume{
+
+  float: right;
+  width: 500px;
+  height:280px;
+  padding: 50px;
+  background-color: #3C2D24;
+  border-radius: 15px;
+  text-align: center;
+  border:1px solid #4F4540;
+  display: flex;
+  flex-wrap:wrap;
+  flex-direction:column;
+  
+
+}
+
+.resume h3{
+
+  color:white;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.resume p{
+
+  color:#7C8080;
+  font-size: 12px;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+
+.resume a{
+
+  
+  background-color: #2FB4C1;
+  width: 150px;
+  margin: 30px 110px;
+  text-align: center;
+  justify-content: center ;
+  padding: 10px;
+  font-size: 12px;
+  text-decoration: none;
+  border-radius: 15px;
+  align-content: center;
+  color: black;
+
+}
+
+.resume a i{
+
+  font-size: 10px;
+  
+}
+
+.resume a:hover{
+
+  color: #7E838A;
+}
+
+/*The below part is the one that styles the timeline in the education section*/
+.timeline{
+
+  position:relative;
+  padding-left: 30px;
+  border-left:3px solid #4db6ac;
+
+  /*teal line*/
+
+  max-width:600px;
+  font-family:Arial,sans-serif;
+  color:white;
+  
+}
+
+.education-item{
+
+  position:relative;
+  margin-bottom: 40px;
+  padding-left:20px;
+
+}
+
+
+
+.education-content h3{
+
+  font-weight:700;
+  font-size:1.2em;
+  margin: 0 0 5px 0;
+  color:white;
+
+}
+
+.education-content h4{
+
+  font-weight:600;
+  color:#66c5cd;
+  margin: 0 0 6px 0;
+
+}
+
+.tl-date{
+
+  font-weight:400;
+  font-size:0.9em;
+  color:#8a8a8a;
+  margin:0 0 12px 0 ;
+
+}
+/*The section above is used to style the education section*/
+
+
+#projects{
+
+  height: 800px;
+  background-color:#262828;
+}
+
+
+.project-card{
+
+  margin: 60px;
+  float: right;
+  width: 600px;
+  height: 480px;
+  border: 1px solid #4D4047;
+  border-radius:15px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+ 
+}
+
+.project-card2{
+
+  margin:60px;
+  width: 600px;
+  border: 1px solid #4D4047;
+  border-radius:15px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+
+.project-body{
+
+  height: fit-content;
+  background-color: #2F273B;
+  color: white;
+  font-size: 13px;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+
+}
+
+#projects img{
+
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.tags{
+
+  background-color: #2FB4C1;
+  font-size: 13px;
+  padding: 5px;
+  border-radius: 15px;
+  margin: 20px;
+  width:80px;
+  text-align: center;
+  color: black;
+
+}
+
+#projects a{
+
+  color:#2FB4C1;
+  text-decoration: none;
+
+}
+
+/* The above section is  used to style the Projects*/
+
+#contact{
+
+  height: 900px;
+  background-color: #36201F;
+}
+
+.contact-body{
+
+  margin: 30px;
+  align-items: center;
+  padding: 15px;
+
+}
+
+.contact-wrapper{
+
+  background-color:#262828;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width:680px;
+  float: right;
+  height: 680px;
+  padding:  20px;
+  border-radius: 15px;
+  font-size: 13px;
+  color: white;
+  
+
+}
+
+#contact-form input{
+
+  width: 600px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  height: 40px;
+  border: 1px solid #3F4141;
+  background-color: #262828;
+  color: white;
+  
+}
+
+#contact-form textarea{
+
+  width: 600px;
+  margin: 15px;
+  height: 300px;
+  border-radius: 15px;
+  border: 1px solid #3F4141;
+  background-color: #262828;
+  color: white;
+}
+
+#contact-form button i{
+
+  font-size: 13px;
+
+}
+
+#contact-form button{
+
+  padding: 5px;
+  margin: 20px;
+  width: 600px;
+  height: 40px;
+  border-radius: 15px;
+  border: 1px solid #3F4141;
+  background-color: #2FB4C1;
+}
+
+.contact-text{
+
+  margin: 20px;
+  width: 550px;
+  padding: 30px;
+
+
+}
+
+.contact-text h3{
+
+  color: white;
+  margin-bottom: 20px;
+}
+
+.contact-text p{
+
+  color: #888686;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.contact-info{
+
+  list-style: none;
+  color: white;
+  font-size: 14px;
+
+}
+
+.contact-info li i{
+
+  color: #2FB4C1;
+  margin: 15px;
+  font-size: 20px;
+}
+
+/*The above section is used to style the contact section*/
+
+.socials{
+
+  float: right;
+  height: 30px;
+  width: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: right;
+}
+
+.socials ul{
+
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+  height: 20px;
+}
+
+.socials li{
+
+  margin: 0 8px;
+
+}
+
+.socials a{
+
+  color: #A7A9A9;
+  font-size:15px;
+  
+}
+
+.socials i:hover{
+
+  color: #2FB4C1;
+}
+
+
+footer {
+
+  font-size: 13px;
+  color: white;
+  height: 30px;
+  background-color: #262828;
+}
+
+/*This section is used to style the footer*/
